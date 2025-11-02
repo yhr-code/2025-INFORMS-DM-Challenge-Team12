@@ -1,0 +1,227 @@
+无监督特征聚类选择结果
+==================================================
+聚类方法: kmeans
+时间戳: 2025-08-31T17:03:52.222349
+原始特征数: 83
+有效特征数: 83
+聚类数: 40
+选择特征数: 40
+配置文件更新: 成功
+
+特征过滤统计:
+  按关键词移除: 0个
+  零方差特征: 0个
+  总移除率: 0.0%
+
+清理后的特征列表 (已写入config.py):
+--------------------------------------------------
+weather_feature_names_cleaned = ['SBT113', 'SBT114', 'SBT123', 'SBT124', 'blh', 'cape', 'cape_1', 'cfnsf', 'cin', 'cnwat', 'd2m', 'fricv', 'frzr', 'fsr', 'gflux', 'gh', 'gh_1', 'gh_2', 'gh_3', 'gh_4', 'gh_5', 'gh_6', 'gh_7', 'gust', 'hail', 'hail_1', 'hcc', 'ishf', 'lai', 'layth', 'lcc', 'lftx', 'lftx4', 'lsm', 'max_10si', 'mcc', 'mdens', 'mslma', 'mstav', 'orog', 'pcdb', 'plpl', 'pres', 'pres_1', 'pres_2', 'pt', 'pwat', 'r', 'r2', 'r_1', 'refc', 'refd', 'refd_1', 'sde', 'sdlwrf', 'sdswrf', 'sdwe', 'sh2', 'slhtf', 'snowc', 'sp', 'sulwrf', 'suswrf', 't', 't2m', 'tcc', 'tcc_1', 'u', 'u10', 'ustm', 'v', 'v10', 'vbdsf', 'vddsf', 'veg', 'veril', 'vgtyp', 'vis', 'vstm', 'vucsh', 'vvcsh', 'wz', 'wz_1']
+
+选择的代表特征列表:
+------------------------------
+ 1. lsm
+ 2. cnwat
+ 3. pres_1
+ 4. SBT114
+ 5. veril
+ 6. pcdb
+ 7. pwat
+ 8. gust
+ 9. sdswrf
+10. v
+11. u10
+12. mslma
+13. sde
+14. sulwrf
+15. gh_3
+16. vis
+17. wz
+18. refc
+19. wz_1
+20. cfnsf
+21. lftx
+22. fsr
+23. gflux
+24. r
+25. cin
+26. hail_1
+27. cape_1
+28. SBT113
+29. mdens
+30. mstav
+31. vstm
+32. ustm
+33. frzr
+34. layth
+35. veg
+36. vgtyp
+37. gh_6
+38. cape
+39. plpl
+40. gh_1
+
+Python列表格式:
+selected_weather_features = ['lsm', 'cnwat', 'pres_1', 'SBT114', 'veril', 'pcdb', 'pwat', 'gust', 'sdswrf', 'v', 'u10', 'mslma', 'sde', 'sulwrf', 'gh_3', 'vis', 'wz', 'refc', 'wz_1', 'cfnsf', 'lftx', 'fsr', 'gflux', 'r', 'cin', 'hail_1', 'cape_1', 'SBT113', 'mdens', 'mstav', 'vstm', 'ustm', 'frzr', 'layth', 'veg', 'vgtyp', 'gh_6', 'cape', 'plpl', 'gh_1']
+
+各簇详情:
+--------------------------------------------------
+簇0: 1个特征
+  代表特征: lsm
+  簇内特征: lsm
+
+簇1: 1个特征
+  代表特征: cnwat
+  簇内特征: cnwat
+
+簇2: 2个特征
+  代表特征: pres_1
+  簇内特征: pres_1, pres_2
+
+簇3: 2个特征
+  代表特征: SBT114
+  簇内特征: SBT114, SBT124
+
+簇4: 2个特征
+  代表特征: veril
+  簇内特征: hail, veril
+
+簇5: 5个特征
+  代表特征: pcdb
+  簇内特征: lcc, pcdb, pres, tcc, tcc_1
+
+簇6: 4个特征
+  代表特征: pwat
+  簇内特征: d2m, pwat, sdlwrf, sh2
+
+簇7: 3个特征
+  代表特征: gust
+  簇内特征: fricv, gust, max_10si
+
+簇8: 7个特征
+  代表特征: sdswrf
+  簇内特征: blh, ishf, sdswrf, slhtf, suswrf, vbdsf, vddsf
+
+簇9: 2个特征
+  代表特征: v
+  簇内特征: v, v10
+
+簇10: 2个特征
+  代表特征: u10
+  簇内特征: u, u10
+
+簇11: 2个特征
+  代表特征: mslma
+  簇内特征: mslma, sp
+
+簇12: 3个特征
+  代表特征: sde
+  簇内特征: sde, sdwe, snowc
+
+簇13: 4个特征
+  代表特征: sulwrf
+  簇内特征: pt, sulwrf, t, t2m
+
+簇14: 3个特征
+  代表特征: gh_3
+  簇内特征: gh_2, gh_3, hcc
+
+簇15: 3个特征
+  代表特征: vis
+  簇内特征: gh, gh_5, vis
+
+簇16: 1个特征
+  代表特征: wz
+  簇内特征: wz
+
+簇17: 3个特征
+  代表特征: refc
+  簇内特征: refc, refd, refd_1
+
+簇18: 1个特征
+  代表特征: wz_1
+  簇内特征: wz_1
+
+簇19: 1个特征
+  代表特征: cfnsf
+  簇内特征: cfnsf
+
+簇20: 2个特征
+  代表特征: lftx
+  簇内特征: lftx, lftx4
+
+簇21: 2个特征
+  代表特征: fsr
+  簇内特征: fsr, orog
+
+簇22: 1个特征
+  代表特征: gflux
+  簇内特征: gflux
+
+簇23: 2个特征
+  代表特征: r
+  簇内特征: r, r_1
+
+簇24: 1个特征
+  代表特征: cin
+  簇内特征: cin
+
+簇25: 1个特征
+  代表特征: hail_1
+  簇内特征: hail_1
+
+簇26: 2个特征
+  代表特征: cape_1
+  簇内特征: cape_1, gh_4
+
+簇27: 2个特征
+  代表特征: SBT113
+  簇内特征: SBT113, SBT123
+
+簇28: 1个特征
+  代表特征: mdens
+  簇内特征: mdens
+
+簇29: 2个特征
+  代表特征: mstav
+  簇内特征: mstav, r2
+
+簇30: 2个特征
+  代表特征: vstm
+  簇内特征: vstm, vvcsh
+
+簇31: 2个特征
+  代表特征: ustm
+  簇内特征: ustm, vucsh
+
+簇32: 1个特征
+  代表特征: frzr
+  簇内特征: frzr
+
+簇33: 1个特征
+  代表特征: layth
+  簇内特征: layth
+
+簇34: 2个特征
+  代表特征: veg
+  簇内特征: lai, veg
+
+簇35: 1个特征
+  代表特征: vgtyp
+  簇内特征: vgtyp
+
+簇36: 2个特征
+  代表特征: gh_6
+  簇内特征: gh_6, gh_7
+
+簇37: 1个特征
+  代表特征: cape
+  簇内特征: cape
+
+簇38: 1个特征
+  代表特征: plpl
+  簇内特征: plpl
+
+簇39: 2个特征
+  代表特征: gh_1
+  簇内特征: gh_1, mcc
+

@@ -1,0 +1,4 @@
+component,variance_explained,interpretation,top_positive,top_negative
+PC1,0.20380102108049028,PC1: Composite weather pattern,"['+SBT124', '+t2m', '+SBT114']","['-pres_2', '-pres_1', '-r2']"
+PC2,0.12354182319570949,PC2: Composite weather pattern,"['+sdlwrf', '+pwat', '+sh2']","['-lftx4', '-lftx', '-mslma']"
+PC3,0.0783083208919932,PC3: Composite weather pattern,"['+fricv', '+slhtf', '+blh']","['-gflux', '-gh_6', '-gh_7']"
